@@ -1,0 +1,3259 @@
+[
+  {
+    "ext": "7z",
+    "name": "7-Zip Archive",
+    "category": "archives",
+    "mimeTypes": [
+      "application/x-7z-compressed"
+    ],
+    "aliases": [],
+    "summary": "A .7z file is a 7-Zip compressed archive, commonly used to bundle and compress files with high compression ratios. Open it with 7-Zip on Windows or compatible archive tools such as WinRAR, Keka, The Unarchiver, p7zip, ZArchiver, or RAR.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/7z"
+  },
+  {
+    "ext": "a2l",
+    "name": "ASAP2 (A2L) ECU description file",
+    "category": "data",
+    "mimeTypes": [
+      "application/A2L"
+    ],
+    "aliases": [],
+    "summary": ".A2L files are data files used in automotive systems for calibration and measurement of ECUs.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/a2l"
+  },
+  {
+    "ext": "aa3",
+    "name": "Sony ATRAC3 audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ATRAC3"
+    ],
+    "aliases": [],
+    "summary": ".AA3 files are audio files associated with Sony's ATRAC3 format, requiring specific software to open and play.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aa3"
+  },
+  {
+    "ext": "aac",
+    "name": "Advanced Audio Coding (AAC)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/aac"
+    ],
+    "aliases": [],
+    "summary": ".AAC files are audio files known for high-quality sound and efficient compression, widely used in streaming and digital music distribution.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aac"
+  },
+  {
+    "ext": "aal",
+    "name": "Sony ATRAC Advanced Lossless audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ATRAC-ADVANCED-LOSSLESS"
+    ],
+    "aliases": [],
+    "summary": ".AAL files are audio files using Sony's ATRAC Advanced Lossless format, known for high-quality audio storage.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aal"
+  },
+  {
+    "ext": "abc",
+    "name": "ABC music notation",
+    "category": "documents",
+    "mimeTypes": [
+      "text/vnd.abc"
+    ],
+    "aliases": [],
+    "summary": ".ABC files are specialized document files often used for music notation and structured data storage, requiring specific software to open.",
+    "otherMeanings": [
+      "ActionScript Byte Code File",
+      "ABC Source Code",
+      "Micrografx ABC FlowCharter 6 File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/abc"
+  },
+  {
+    "ext": "abw",
+    "name": "AbiWord document",
+    "category": "documents",
+    "mimeTypes": [
+      "application/x-abiword"
+    ],
+    "aliases": [],
+    "summary": ".ABW files are document files created by AbiWord, a free word processing program. They can be opened with AbiWord or other compatible software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/abw"
+  },
+  {
+    "ext": "ac2",
+    "name": "Banana Accounting file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.banana-accounting"
+    ],
+    "aliases": [],
+    "summary": ".AC2 files are data files used by Banana Accounting for managing financial information, including transactions and budgets.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ac2"
+  },
+  {
+    "ext": "ac3",
+    "name": "Dolby Digital (AC-3) audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ac3"
+    ],
+    "aliases": [],
+    "summary": ".AC3 files are audio files known for their surround sound capabilities, often used in DVDs and digital broadcasts.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ac3"
+  },
+  {
+    "ext": "acc",
+    "name": "ACC data",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.americandynamics.acc"
+    ],
+    "aliases": [],
+    "summary": ".ACC files are specialized data files used by specific applications, often related to security systems, and require compatible software to open.",
+    "otherMeanings": [
+      "Graphics Accounts Data File",
+      "GEM Accessory File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/acc"
+  },
+  {
+    "ext": "acn",
+    "name": "ACN audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/asc"
+    ],
+    "aliases": [],
+    "summary": ".ACN files are specialized audio files used in specific applications, requiring compatible software to open and play.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/acn"
+  },
+  {
+    "ext": "acu",
+    "name": "ACUCOBOL-GT compiled program",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.acucobol"
+    ],
+    "aliases": [],
+    "summary": ".ACU files are compiled data files used by COBOL applications to execute code efficiently across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/acu"
+  },
+  {
+    "ext": "adts",
+    "name": "Audio Data Transport Stream (ADTS)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/aac"
+    ],
+    "aliases": [],
+    "summary": ".ADTS files are audio files used primarily for streaming high-quality audio, leveraging the AAC format for efficient compression.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/adts"
+  },
+  {
+    "ext": "aep",
+    "name": "Adobe After Effects project",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.audiograph"
+    ],
+    "aliases": [],
+    "summary": ".AEP files are project files used by Adobe After Effects for creating motion graphics and visual effects.",
+    "otherMeanings": [
+      "Activ E-Book Project",
+      "Advanced Encryption Package Encrypted File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aep"
+  },
+  {
+    "ext": "afp",
+    "name": "Advanced Function Presentation (AFP) document",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.afpc.modca"
+    ],
+    "aliases": [],
+    "summary": ".AFP files are specialized data files used primarily in high-volume printing and document management systems, supporting complex document layouts.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/afp"
+  },
+  {
+    "ext": "age",
+    "name": "AGE data",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.age"
+    ],
+    "aliases": [],
+    "summary": ".AGE files are specialized data files used in specific applications, requiring compatible software to open.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/age"
+  },
+  {
+    "ext": "ai",
+    "name": "Adobe Illustrator artwork",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".AI files are vector graphics files primarily used in Adobe Illustrator, suitable for creating scalable illustrations, logos, and designs.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ai"
+  },
+  {
+    "ext": "aif",
+    "name": "Audio Interchange File Format (AIFF)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-aiff"
+    ],
+    "aliases": [],
+    "summary": ".AIF files are audio files used for storing high-quality sound data, compatible with various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aif"
+  },
+  {
+    "ext": "aifc",
+    "name": "Compressed AIFF (AIFF-C) audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-aiff"
+    ],
+    "aliases": [],
+    "summary": ".AIFC files are compressed audio files used across various platforms for high-quality sound storage.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aifc"
+  },
+  {
+    "ext": "aiff",
+    "name": "Audio Interchange File Format (AIFF)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-aiff"
+    ],
+    "aliases": [],
+    "summary": ".AIFF files are high-quality audio files commonly used for professional audio editing and playback.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aiff"
+  },
+  {
+    "ext": "ait",
+    "name": "AIT data",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.dvb.ait"
+    ],
+    "aliases": [],
+    "summary": ".AIT files are data files used primarily for storing application-specific information and can be opened with compatible software across various platforms.",
+    "otherMeanings": [
+      "Adobe Illustrator Template"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ait"
+  },
+  {
+    "ext": "alc",
+    "name": "Alchemy chemical data file",
+    "category": "data",
+    "mimeTypes": [
+      "chemical/x-alchemy"
+    ],
+    "aliases": [],
+    "summary": ".ALC files are specialized data files used by certain applications, often related to chemical data processing.",
+    "otherMeanings": [
+      "Ableton Live Clip File",
+      "Dynamics AX Label Description File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/alc"
+  },
+  {
+    "ext": "ami",
+    "name": "AMI data",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.amiga.ami"
+    ],
+    "aliases": [],
+    "summary": "The .AMI file format is a data file used by specific applications, often requiring compatible software to open across various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ami"
+  },
+  {
+    "ext": "aml",
+    "name": "AutomationML document",
+    "category": "data",
+    "mimeTypes": [
+      "application/AML"
+    ],
+    "aliases": [],
+    "summary": ".AML files are data files used by specific applications for structured data storage and exchange, compatible with various platforms.",
+    "otherMeanings": [
+      "ACPI Machine Language File",
+      "Arc Macro Language File",
+      "Automation Markup Language File",
+      "Abstract Markup Language",
+      "Microsoft Assistance Markup Language File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/aml"
+  },
+  {
+    "ext": "amlx",
+    "name": "AutomationML package (AMLX)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/automationml-amlx+zip"
+    ],
+    "aliases": [],
+    "summary": ".AMLX files are archive files used primarily in automation and engineering applications, compatible with multiple platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/amlx"
+  },
+  {
+    "ext": "amr",
+    "name": "Adaptive Multi-Rate (AMR) audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/AMR"
+    ],
+    "aliases": [],
+    "summary": "AMR files are audio files primarily used for voice recordings and can be opened with various media players across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/amr"
+  },
+  {
+    "ext": "anx",
+    "name": "Annodex media file",
+    "category": "data",
+    "mimeTypes": [
+      "application/annodex"
+    ],
+    "aliases": [],
+    "summary": ".ANX files are data files used in various applications, often requiring specific software to open them.",
+    "otherMeanings": [
+      "HotDocs Answer File",
+      "Annodex Exchange Format File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/anx"
+  },
+  {
+    "ext": "apng",
+    "name": "Animated PNG (APNG)",
+    "category": "images",
+    "mimeTypes": [
+      "image/apng"
+    ],
+    "aliases": [],
+    "summary": ".APNG files are animated image files that extend the PNG format to support animations, commonly used for web graphics and similar applications.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/apng"
+  },
+  {
+    "ext": "apr",
+    "name": "Lotus Approach database view",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.lotus-approach"
+    ],
+    "aliases": [],
+    "summary": "An .APR file is most commonly a Lotus Approach 97 database view/data file, registered with the MIME type application/vnd.lotus-approach. The main application associated with it is IBM Lotus Approach, part of Lotus SmartSuite.",
+    "otherMeanings": [
+      "ArcView Project File",
+      "Animate Publish Profile",
+      "Apadana Project File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/apr"
+  },
+  {
+    "ext": "art",
+    "name": "ART data",
+    "category": "data",
+    "mimeTypes": [
+      "message/rfc822"
+    ],
+    "aliases": [],
+    "summary": ".ART is an ambiguous file extension used by several unrelated formats, most notably BERNINA embroidery designs, ArtCAM/Carveco model files, and the older AOL ART image format. To open one, first identify which type of .ART file you have, then use the matching application.",
+    "otherMeanings": [
+      "Visual Paradigm Online Artwork",
+      "Artifacts Artifact File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/art"
+  },
+  {
+    "ext": "asc",
+    "name": "ASCII-armored OpenPGP file",
+    "category": "data",
+    "mimeTypes": [
+      "application/pgp-keys"
+    ],
+    "aliases": [],
+    "summary": ".ASC files are most commonly ASCII-armored OpenPGP files: encrypted messages, public or private keys, or detached signatures. Open them with OpenPGP software such as GnuPG, Gpg4win/Kleopatra, or compatible Thunderbird features; a text editor can only show the armored text.",
+    "otherMeanings": [
+      "ActionScript Communication File",
+      "Autodesk ASCII Export File",
+      "LTspice Circuit Schematic File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/asc"
+  },
+  {
+    "ext": "asf",
+    "name": "ASF media container",
+    "category": "video",
+    "mimeTypes": [
+      "application/vnd.ms-asf"
+    ],
+    "aliases": [],
+    "summary": ".ASF files are multimedia streaming container files used primarily for video and audio data, compatible with various media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/asf"
+  },
+  {
+    "ext": "asice",
+    "name": "ASiC-E electronic signature container",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.etsi.asic-e+zip"
+    ],
+    "aliases": [],
+    "summary": ".ASICE is an ETSI ASiC-E electronic signature container: a ZIP-based archive that bundles signed documents with their digital signatures and related metadata. Open it with an e-signature or ASiC validation application, not by simply renaming it.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/asice"
+  },
+  {
+    "ext": "asics",
+    "name": "ASiC-S electronic signature container",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.etsi.asic-s+zip"
+    ],
+    "aliases": [],
+    "summary": ".ASICS files are ETSI ASiC-S digital-signature containers: ZIP-based archives that package one data object with electronic signatures or timestamps. Open them with ASiC/DigiDoc-compatible validation or signing software, not by simply renaming the file.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/asics"
+  },
+  {
+    "ext": "ass",
+    "name": "Advanced SubStation Alpha subtitles (.ASS)",
+    "category": "subtitles",
+    "mimeTypes": [
+      "audio/aac"
+    ],
+    "aliases": [],
+    "summary": ".ASS files are most commonly Advanced SubStation Alpha subtitle files, not audio files. They are text-based subtitles used for styled captions, karaoke effects, positioning, and other advanced subtitle layout features.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ass"
+  },
+  {
+    "ext": "at3",
+    "name": "Sony ATRAC3 audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ATRAC3"
+    ],
+    "aliases": [],
+    "summary": "An .AT3 file is usually a Sony ATRAC3 audio file, a compressed audio format associated with MiniDisc, PSP, and older Sony audio workflows. It is best opened with a media player or audio tool that includes ATRAC3 decoding, such as VLC or FFmpeg-based software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/at3"
+  },
+  {
+    "ext": "au",
+    "name": "Au audio (Sun/NeXT)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/basic"
+    ],
+    "aliases": [],
+    "summary": ".AU files are audio files typically used for sound recordings and can be played using compatible audio software across various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/au"
+  },
+  {
+    "ext": "auc",
+    "name": "TAMP Apex Update Confirm message",
+    "category": "data",
+    "mimeTypes": [
+      "application/tamp-apex-update-confirm"
+    ],
+    "aliases": [],
+    "summary": ".AUC is officially registered for application/tamp-apex-update-confirm, a specialized Trust Anchor Management Protocol confirmation file. It is not a normal document or spreadsheet and is usually opened or processed by TAMP/PKI trust-anchor management software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/auc"
+  },
+  {
+    "ext": "avcs",
+    "name": "HEIF AVC image sequence",
+    "category": "images",
+    "mimeTypes": [
+      "image/avcs"
+    ],
+    "aliases": [],
+    "summary": ".AVCS is a HEIF-family image sequence format for AVC/H.264-coded image sequences. It is a standards-based but uncommon format, so support is much more limited than for .jpg, .png, or typical .heic files.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/avcs"
+  },
+  {
+    "ext": "avi",
+    "name": "Audio Video Interleave (AVI)",
+    "category": "video",
+    "mimeTypes": [
+      "video/x-msvideo"
+    ],
+    "aliases": [],
+    "summary": "AVI files are versatile video files used for storing both audio and video data, compatible with various media players across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/avi"
+  },
+  {
+    "ext": "avif",
+    "name": "AV1 Image File Format (AVIF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/avif"
+    ],
+    "aliases": [],
+    "summary": ".AVIF files are modern image files known for their high compression efficiency and quality, supported by various software across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/avif"
+  },
+  {
+    "ext": "awb",
+    "name": "AMR-WB speech audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/AMR-WB"
+    ],
+    "aliases": [],
+    "summary": ".AWB is the usual filename extension for AMR-WB, a wideband speech audio format used for encoded voice. It is best opened or converted with software that supports AMR-WB, such as FFmpeg/ffplay.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/awb"
+  },
+  {
+    "ext": "axv",
+    "name": "Annodex video",
+    "category": "video",
+    "mimeTypes": [
+      "video/annodex"
+    ],
+    "aliases": [],
+    "summary": ".AXV is most commonly an Annodex video file, an Ogg-based media container with annotation metadata. It is an uncommon/legacy video format best opened with a player that explicitly supports Annodex, such as VLC.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/axv"
+  },
+  {
+    "ext": "azf",
+    "name": "AirZip FileSECURE file (AZF)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.airzip.filesecure.azf"
+    ],
+    "aliases": [],
+    "summary": ".AZF is an AirZip FileSECURE secure file format, not a normal ZIP-style archive. It is a proprietary encrypted/rights-managed format intended to be opened with AirZip FileSECURE Reader.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/azf"
+  },
+  {
+    "ext": "azs",
+    "name": "AirZip FileSECURE container (AZS)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.airzip.filesecure.azs"
+    ],
+    "aliases": [],
+    "summary": ".AZS files are AirZip FileSECURE secure container files, not ordinary ZIP archives. They are intended to be opened with AirZip FileSECURE Reader, primarily on Windows.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/azs"
+  },
+  {
+    "ext": "azw3",
+    "name": "AZW3 ebook",
+    "category": "ebooks",
+    "mimeTypes": [
+      "application/vnd.amazon.mobi8-ebook"
+    ],
+    "aliases": [],
+    "summary": ".AZW3 files are eBook files primarily used by Amazon Kindle devices and apps, offering advanced formatting options.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/azw3"
+  },
+  {
+    "ext": "bar",
+    "name": "Qualcomm BREW application resource",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.qualcomm.brew-app-res"
+    ],
+    "aliases": [],
+    "summary": ".BAR files are most commonly Qualcomm BREW Application Resource files: binary resource bundles used by BREW/Brew MP mobile applications. They usually contain compiled resources such as strings, images, and resource metadata, and are mainly opened with BREW development tools rather than everyday document viewers.",
+    "otherMeanings": [
+      "Age of Empires 3 Data File",
+      "Age of Mythology Data File",
+      "XnViewMP Custom Toolbars"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bar"
+  },
+  {
+    "ext": "bed",
+    "name": "Browser Extensible Data (BED)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.realvnc.bed"
+    ],
+    "aliases": [],
+    "summary": ".BED most commonly refers to the Browser Extensible Data format, a whitespace-delimited genomic feature file used by genome browsers and bioinformatics tools. The extension is also used by unrelated binary formats, including PLINK genotype data and a RealVNC vendor format, so the correct app depends on where the file came from.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bed"
+  },
+  {
+    "ext": "bh2",
+    "name": "Fujitsu OASYS Presentation file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.fujitsu.oasysprs"
+    ],
+    "aliases": [],
+    "summary": ".BH2 is a Fujitsu OASYS Presentation data file associated with the registered MIME type application/vnd.fujitsu.oasysprs. It is a legacy/specialized presentation format and usually requires Fujitsu OASYS Presentation or an export from the original sender.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bh2"
+  },
+  {
+    "ext": "bik",
+    "name": "Bink Video (BIK)",
+    "category": "video",
+    "mimeTypes": [
+      "video/vnd.radgamettools.bink"
+    ],
+    "aliases": [],
+    "summary": ".BIK files are video files used primarily in gaming and multimedia applications, playable with specific software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bik"
+  },
+  {
+    "ext": "bin",
+    "name": "BIN system file",
+    "category": "system",
+    "mimeTypes": [
+      "application/octet-stream"
+    ],
+    "aliases": [],
+    "summary": ".BIN is a generic extension for binary (non-text) data. Most commonly for end users, it appears as part of a BIN/CUE optical disc image where a .cue text file describes one or more .bin data tracks.",
+    "otherMeanings": [
+      "Sega Genesis Game ROM",
+      "Unix Executable File",
+      "PSX PlayStation BIOS Image",
+      "BlackBerry IT Policy File",
+      "Router Firmware File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bin"
+  },
+  {
+    "ext": "bk2",
+    "name": "Bink Video 2 (BK2)",
+    "category": "video",
+    "mimeTypes": [
+      "video/vnd.radgamettools.bink"
+    ],
+    "aliases": [],
+    "summary": ".BK2 is most commonly a Bink Video 2 file (RAD Game Tools), widely used for in-game cutscenes. You typically open it with RAD Video Tools/Bink or software that can decode Bink video.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bk2"
+  },
+  {
+    "ext": "bmp",
+    "name": "Windows Bitmap (BMP)",
+    "category": "images",
+    "mimeTypes": [
+      "image/bmp"
+    ],
+    "aliases": [],
+    "summary": ".BMP files are raster image files that can be opened with various image viewing and editing software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bmp"
+  },
+  {
+    "ext": "bsp",
+    "name": "Valve Source compiled map (BSP)",
+    "category": "data",
+    "mimeTypes": [
+      "model/vnd.valve.source.compiled-map"
+    ],
+    "aliases": [],
+    "summary": ".BSP most commonly refers to Valve (Source/GoldSrc) compiled map files used by games and modding tools. To open one, you typically need the related game or a map/modding tool that understands BSP “lumps.”",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/bsp"
+  },
+  {
+    "ext": "c3d",
+    "name": "C3D file (biomechanics/mocap or Chem3D)",
+    "category": "3d",
+    "mimeTypes": [
+      "chemical/x-chem3d"
+    ],
+    "aliases": [],
+    "summary": ".C3D most commonly refers to the C3D biomechanics/motion-capture data format used to store synchronized 3D point (marker) data and analog sensor signals. It can also refer to the Chem3D chemical file format, so opening it depends on what created the file.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/c3d"
+  },
+  {
+    "ext": "c4f",
+    "name": "Clonk group file (C4F)",
+    "category": "3d",
+    "mimeTypes": [
+      "application/vnd.clonk.c4group"
+    ],
+    "aliases": [],
+    "summary": ".C4F is a Clonk “group” (package/archive) file most commonly used as an Image Scenario Folder for the Clonk engine. It uses the registered media type application/vnd.clonk.c4group and is typically opened with Clonk-related tools or the game itself.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/c4f"
+  },
+  {
+    "ext": "c4u",
+    "name": "Clonk group update file (C4U)",
+    "category": "3d",
+    "mimeTypes": [
+      "application/vnd.clonk.c4group"
+    ],
+    "aliases": [],
+    "summary": ".c4u is a Clonk/OpenClonk “group file” (C4Group) used to bundle game/update data. It’s associated with the official MIME type application/vnd.clonk.c4group.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/c4u"
+  },
+  {
+    "ext": "c9r",
+    "name": "Cryptomator vault file (C9R)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.cryptomator.encrypted"
+    ],
+    "aliases": [],
+    "summary": ".c9r files are Cryptomator vault objects (encrypted file contents and metadata) and are meant to be opened by unlocking the vault with Cryptomator, not by a regular document viewer.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/c9r"
+  },
+  {
+    "ext": "c9s",
+    "name": "Cryptomator vault file (C9S)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.cryptomator.encrypted"
+    ],
+    "aliases": [],
+    "summary": ".c9s files are Cryptomator encrypted files stored inside a Cryptomator vault. You typically open them by unlocking/mounting the vault with Cryptomator rather than opening the .c9s file directly.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/c9s"
+  },
+  {
+    "ext": "cap",
+    "name": "Packet capture (CAP)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.tcpdump.pcap"
+    ],
+    "aliases": [],
+    "summary": ".CAP is most commonly a network packet capture file (pcap) containing captured network traffic. You typically open it with Wireshark or other pcap-compatible tools rather than renaming the file.",
+    "otherMeanings": [
+      "ASUS BIOS Update File",
+      "Construct Game Development File",
+      "Capella Score",
+      "PASCO Capstone Experiment File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cap"
+  },
+  {
+    "ext": "cbr",
+    "name": "Comic book archive (RAR)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.comicbook-rar"
+    ],
+    "aliases": [],
+    "summary": ".CBR is a comic book archive that is usually a RAR file containing images (pages) in reading order. You open it with a comic/ebook reader that supports CBR or by extracting the RAR archive to view the images.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cbr"
+  },
+  {
+    "ext": "cda",
+    "name": "CD audio track shortcut (.CDA)",
+    "category": "audio",
+    "mimeTypes": [
+      "application/x-cdf"
+    ],
+    "aliases": [],
+    "summary": ".CDA files are not real audio files; they are small Windows-generated track shortcut entries for songs on an audio CD (CD-DA/“Red Book”). They only work when the referenced audio CD is available in a disc drive.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cda"
+  },
+  {
+    "ext": "cdf",
+    "name": "NASA Common Data Format (CDF)",
+    "category": "data",
+    "mimeTypes": [
+      "application/x-cdf"
+    ],
+    "aliases": [],
+    "summary": ".cdf most commonly refers to NASA’s Common Data Format (CDF), a self-describing scientific data container for scalar and multidimensional datasets. You typically open it with scientific tools such as MATLAB, Python libraries (SpacePy/CDFlib), Wolfram Language, or NASA’s CDF utilities.",
+    "otherMeanings": [
+      "Computable Document Format File (Legacy)",
+      "CryENGINE Character Definition File",
+      "Nominal Small Business Accounting Company Data File",
+      "NetCDF Format File",
+      "Affymetrix Chip Definition File",
+      "Content Definition File",
+      "Channel Definition Format"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cdf"
+  },
+  {
+    "ext": "cdr",
+    "name": "CDR CAD drawing",
+    "category": "cad",
+    "mimeTypes": [
+      "image/x-coreldraw"
+    ],
+    "aliases": [],
+    "summary": ".CDR is the native drawing document format for CorelDRAW, commonly used for vector graphics, page layout, and print workflows. The most reliable way to open it is with CorelDRAW on a desktop computer.",
+    "otherMeanings": [
+      "Raw CD Audio Data",
+      "Crash Data Retrieval Data File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cdr"
+  },
+  {
+    "ext": "cdt",
+    "name": "CorelDRAW template",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-coreldrawtemplate"
+    ],
+    "aliases": [],
+    "summary": ".CDT is most commonly a CorelDRAW Template file used to start new CorelDRAW designs with predefined page setup, styles, and objects. It typically opens in CorelDRAW and is associated with the MIME type image/x-coreldrawtemplate on some systems.",
+    "otherMeanings": [
+      "CD-Text File",
+      "WiiU Super Mario Maker Course Data File",
+      "ConceptDraw DIAGRAM Template (Legacy)"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cdt"
+  },
+  {
+    "ext": "cdx",
+    "name": "ChemDraw Exchange (CDX)",
+    "category": "data",
+    "mimeTypes": [
+      "chemical/x-cdx"
+    ],
+    "aliases": [],
+    "summary": ".CDX is the ChemDraw Exchange (CDX) binary file format used to store chemical structures and drawings. It’s most commonly opened with ChemDraw-compatible chemistry tools or converted via CDXML or other chemical formats.",
+    "otherMeanings": [
+      "Compound Index File",
+      "Alpha Five Table Index File",
+      "CorelDRAW Compressed File",
+      "ConceptDraw DIAGRAM XML Document"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cdx"
+  },
+  {
+    "ext": "cdy",
+    "name": "Cinderella construction file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.cinderella"
+    ],
+    "aliases": [],
+    "summary": ".CDY files are Cinderella construction files used by the Cinderella interactive geometry software. Open them with Cinderella, or use a compatible geometry viewer such as OK Geometry for browsing.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cdy"
+  },
+  {
+    "ext": "cld",
+    "name": "CLD data",
+    "category": "data",
+    "mimeTypes": [
+      "model/vnd.cld"
+    ],
+    "aliases": [],
+    "summary": ".CLD can refer to two unrelated formats: (1) an OpenVMS command definition file used by DIGITAL Command Language (DCL), or (2) an Illuscio volumetric imaging CLD point data/metadata file (IANA media type model/vnd.cld). How you open it depends on which one you have.",
+    "otherMeanings": [
+      "Canon CD Label Template",
+      "ClamAV Virus Definitions File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cld"
+  },
+  {
+    "ext": "clkw",
+    "name": "Clicker word bank",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.crick.clicker.wordbank"
+    ],
+    "aliases": [],
+    "summary": ".CLKW is a Clicker (Crick Software) pop-up word bank file. Open it with Clicker on Windows or macOS; other platforms typically require transferring the file to a supported desktop app.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/clkw"
+  },
+  {
+    "ext": "cls",
+    "name": "LaTeX class file",
+    "category": "documents",
+    "mimeTypes": [
+      "text/x-tex"
+    ],
+    "aliases": [],
+    "summary": ".CLS most commonly refers to a LaTeX “class” file that defines a document’s structure and formatting rules. You typically open or edit it with a text editor, and it is used by a TeX/LaTeX distribution when compiling documents.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cls"
+  },
+  {
+    "ext": "cod",
+    "name": "BlackBerry application binary (COD)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.rim.cod"
+    ],
+    "aliases": [],
+    "summary": ".COD files are most commonly BlackBerry application binaries used for installing apps on BlackBerry devices (often delivered “over the air”). They are not general-purpose “data files” and typically won’t open meaningfully in standard desktop apps.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cod"
+  },
+  {
+    "ext": "cpl",
+    "name": "Call Processing Language (CPL) script",
+    "category": "data",
+    "mimeTypes": [
+      "application/cpl+xml"
+    ],
+    "aliases": [],
+    "summary": ".CPL is most commonly an XML-based Call Processing Language (CPL) script used to control Internet telephony call handling; on Windows, .cpl is also widely known as a different thing: Control Panel applet executables.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cpl"
+  },
+  {
+    "ext": "cpp",
+    "name": "C++ source file",
+    "category": "code",
+    "mimeTypes": [
+      "text/x-c++src"
+    ],
+    "aliases": [],
+    "summary": ".CPP files are C++ source code files used in software development. You open them in a code editor or an IDE, and you compile them with a C++ compiler (for example, GCC or Visual Studio).",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cpp"
+  },
+  {
+    "ext": "cpt",
+    "name": "Corel PHOTO-PAINT image",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-corelphotopaint"
+    ],
+    "aliases": [],
+    "summary": ".CPT is the Corel PHOTO-PAINT bitmap image format. It is best opened in Corel PHOTO-PAINT, and CorelDRAW can also import/export it.",
+    "otherMeanings": [
+      "Ccrypt Encrypted Archive",
+      "Compact Pro Archive",
+      "DTS Compact Audio File",
+      "Pocket Slides Presentation"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cpt"
+  },
+  {
+    "ext": "cql",
+    "name": "CQL source file",
+    "category": "documents",
+    "mimeTypes": [
+      "text/cql"
+    ],
+    "aliases": [],
+    "summary": ".cql is most commonly a plain-text file containing CQL (Clinical Quality Language or Contextual Query Language) statements. You typically open it in a text editor or in tooling specific to the CQL dialect you are using.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cql"
+  },
+  {
+    "ext": "cr2",
+    "name": "Canon Raw image (CR2)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-canon-cr2"
+    ],
+    "aliases": [],
+    "summary": ".CR2 files are Canon Raw Image Files used by Canon digital cameras to store uncompressed image data. They can be opened with various photo editing software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cr2"
+  },
+  {
+    "ext": "crl",
+    "name": "Certificate Revocation List",
+    "category": "certificates",
+    "mimeTypes": [
+      "application/pkix-crl"
+    ],
+    "aliases": [],
+    "summary": ".CRL is a Certificate Revocation List file used in X.509 PKI to publish certificates that have been revoked. It’s typically opened with certificate tools (Windows Certificate Import Wizard) or inspected/converted with OpenSSL.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/crl"
+  },
+  {
+    "ext": "crt",
+    "name": "X.509 certificate (CRT)",
+    "category": "certificates",
+    "mimeTypes": [
+      "application/x-x509-ca-cert"
+    ],
+    "aliases": [],
+    "summary": ".CRT most commonly contains an X.509 digital certificate (often PEM or DER encoded) used for TLS/SSL and trust chains. You typically open it with certificate tools (view/import) rather than “run” it like a document.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/crt"
+  },
+  {
+    "ext": "crw",
+    "name": "Canon Raw image (CRW)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-canon-crw"
+    ],
+    "aliases": [],
+    "summary": ".CRW files are Canon RAW image files used by some Canon digital cameras, often requiring specific software to open and edit.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/crw"
+  },
+  {
+    "ext": "csd",
+    "name": "Csound unified file (CSD)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/csound"
+    ],
+    "aliases": [],
+    "summary": ".CSD is the Csound “unified file format” that bundles an orchestra, a score, and performance options into one file. You typically open (run) it with the Csound command-line program or edit it in CsoundQt.",
+    "otherMeanings": [
+      "Steam Game Data Backup File",
+      "Compact Shared Document",
+      "Manga Studio Scene File",
+      "POEM / Huskygram / Singer EU Embroidery File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csd"
+  },
+  {
+    "ext": "csh",
+    "name": "C shell script",
+    "category": "documents",
+    "mimeTypes": [
+      "text/x-csh"
+    ],
+    "aliases": [],
+    "summary": ".csh files are typically C shell (csh/tcsh) script files containing plain-text commands for Unix-like shells. You can open them in a text editor, and on systems with csh/tcsh you can also run them as scripts.",
+    "otherMeanings": [
+      "Photoshop Custom Shapes File",
+      "Cubase Waveform File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csh"
+  },
+  {
+    "ext": "csl",
+    "name": "Citation Style Language (CSL) style",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.citationstyles.style+xml"
+    ],
+    "aliases": [],
+    "summary": ".csl files are Citation Style Language (CSL) style definitions used to format citations and bibliographies. They are XML-based and are commonly installed/used by citation managers such as Zotero.",
+    "otherMeanings": [
+      "CineStyle Color Lookup File",
+      "Corel Symbol Library"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csl"
+  },
+  {
+    "ext": "csm",
+    "name": "OpenCSM / Engineering Sketch Pad script (CSM)",
+    "category": "data",
+    "mimeTypes": [
+      "chemical/x-csml"
+    ],
+    "aliases": [],
+    "summary": ".CSM most commonly refers to a plain-text script/configuration file used by OpenCSM/Engineering Sketch Pad (ESP) for constructive solid modeling. The same .CSM extension is also used for optical motion-tracking marker data in Character Studio workflows, so the right app depends on where the file came from.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csm"
+  },
+  {
+    "ext": "csp",
+    "name": "CommonSpace data file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.commonspace"
+    ],
+    "aliases": [],
+    "summary": ".CSP most commonly refers to a CommonSpace data file (MIME: application/vnd.commonspace), a binary format created by CommonSpace software. Because “.csp” is also used for unrelated web/server page formats, identifying the originating app is key to opening it correctly.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csp"
+  },
+  {
+    "ext": "css",
+    "name": "CSS stylesheet",
+    "category": "web",
+    "mimeTypes": [
+      "text/css"
+    ],
+    "aliases": [],
+    "summary": ".css is a Cascading Style Sheets (CSS) text file used to control the look and layout of web pages. You can open it in any text editor, and it is commonly edited with code editors that understand CSS.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/css"
+  },
+  {
+    "ext": "csv",
+    "name": "Comma-Separated Values (CSV)",
+    "category": "documents",
+    "mimeTypes": [
+      "text/csv"
+    ],
+    "aliases": [],
+    "summary": ".CSV files are plain text files used to store tabular data, which can be opened with spreadsheet software or text editors on various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csv"
+  },
+  {
+    "ext": "csvs",
+    "name": "CSV Schema Language file",
+    "category": "documents",
+    "mimeTypes": [
+      "text/csv-schema"
+    ],
+    "aliases": [],
+    "summary": ".csvs is a CSV Schema Language file: a text-based schema that describes how to interpret a CSV dataset (columns, types, constraints, etc.). It is typically opened and edited in a code editor, and then used by tools that support CSV Schema.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/csvs"
+  },
+  {
+    "ext": "ctx",
+    "name": "CTX data",
+    "category": "data",
+    "mimeTypes": [
+      "chemical/x-ctx"
+    ],
+    "aliases": [],
+    "summary": ".CTX is an ambiguous extension most commonly seen as either a chemical structure data file (Gasteiger group CTX) or a Visual Basic UserControl binary data file used with VB projects.",
+    "otherMeanings": [
+      "Cherrytree Password-protected SQLite Document",
+      "Valve ICE Encoded Script"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ctx"
+  },
+  {
+    "ext": "cuc",
+    "name": "TAMP Community Update Confirm message",
+    "category": "data",
+    "mimeTypes": [
+      "application/tamp-community-update-confirm"
+    ],
+    "aliases": [],
+    "summary": ".CUC is most commonly a Trust Anchor Management Protocol (TAMP) “Community Update Confirm” message file, identified by the media type application/tamp-community-update-confirm. The same .cuc extension is also used by Naviter SeeYou for “Contest file (CUC)”, so the correct app depends on where the file came from.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cuc"
+  },
+  {
+    "ext": "cw",
+    "name": "CU-Writer document (.cw)",
+    "category": "data",
+    "mimeTypes": [
+      "application/prs.cww"
+    ],
+    "aliases": [],
+    "summary": ".cw is a CU-Writer (Word Chula) document/data file format associated with the registered MIME type application/prs.cww. It is primarily intended for use with the CU-Writer word processor on Windows.",
+    "otherMeanings": [
+      "ClassiCube Map",
+      "CardWorks Template"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cw"
+  },
+  {
+    "ext": "cwl",
+    "name": "Common Workflow Language (CWL) document",
+    "category": "data",
+    "mimeTypes": [
+      "application/cwl"
+    ],
+    "aliases": [],
+    "summary": ".cwl files are Common Workflow Language (CWL) documents that describe command-line tools and workflows. You typically open and run them with a CWL runner such as cwltool or another CWL implementation.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cwl"
+  },
+  {
+    "ext": "cww",
+    "name": "CWW data",
+    "category": "data",
+    "mimeTypes": [
+      "application/prs.cww"
+    ],
+    "aliases": [],
+    "summary": ".CWW is an ambiguous extension most commonly seen as either a Crossword Weaver puzzle file or a WoodWorks (structural engineering) binary database file. To open it, first identify which program created it, then use the matching desktop application.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cww"
+  },
+  {
+    "ext": "cxf",
+    "name": "Chemical eXchange Format (CXF)",
+    "category": "data",
+    "mimeTypes": [
+      "chemical/x-cxf"
+    ],
+    "aliases": [],
+    "summary": ".CXF is most commonly a Chemical eXchange Format (CXF) file used to exchange chemical structure and related data between cheminformatics tools. It is typically opened with chemistry software such as CAS STN Express.",
+    "otherMeanings": [
+      "Picasa Collage File",
+      "Coordinates Export Format",
+      "Cuttlefish Extended Format File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cxf"
+  },
+  {
+    "ext": "cxx",
+    "name": "C++ source file",
+    "category": "code",
+    "mimeTypes": [
+      "text/x-c++src"
+    ],
+    "aliases": [],
+    "summary": ".cxx is most commonly a C++ source code file (an implementation file). You open it with a code editor or IDE, and you compile it with a C++ compiler such as g++.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/cxx"
+  },
+  {
+    "ext": "dae",
+    "name": "COLLADA 3D model (.DAE)",
+    "category": "3d",
+    "mimeTypes": [
+      "model/vnd.collada+xml"
+    ],
+    "aliases": [],
+    "summary": ".DAE is most commonly a COLLADA Digital Asset Exchange file: an XML-based 3D scene/model format. You typically open it by importing it into a 3D application (or a GIS/3D city tool) that supports COLLADA.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dae"
+  },
+  {
+    "ext": "dbf",
+    "name": "dBase database (.DBF)",
+    "category": "gis",
+    "mimeTypes": [
+      "application/vnd.dbf"
+    ],
+    "aliases": [],
+    "summary": ".DBF is a dBASE table file used to store rows and columns of data. It’s widely supported by database/spreadsheet tools and is also commonly used as the attribute table in ESRI Shapefiles.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dbf"
+  },
+  {
+    "ext": "dcd",
+    "name": "DCD data",
+    "category": "data",
+    "mimeTypes": [
+      "application/DCD"
+    ],
+    "aliases": [],
+    "summary": ".DCD most commonly refers to a molecular dynamics trajectory file used by tools like VMD and libraries like MDAnalysis, or to an ASAM GDI “DCD” document used in automation/test bed systems (IANA: application/DCD). To open it successfully you usually need companion files (e.g., a structure/topology) and software that matches the specific DCD meaning.",
+    "otherMeanings": [
+      "DesignCAD Drawing",
+      "DisCryptor Encrypted Database"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dcd"
+  },
+  {
+    "ext": "dcm",
+    "name": "DICOM medical image",
+    "category": "data",
+    "mimeTypes": [
+      "application/dicom"
+    ],
+    "aliases": [],
+    "summary": ".DCM most commonly refers to a DICOM medical imaging file (DICOM Part 10), used to store images and related clinical metadata.",
+    "otherMeanings": [
+      "DiskCatalogMaker Catalog",
+      "DCM Audio Module"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dcm"
+  },
+  {
+    "ext": "dcr",
+    "name": "Adobe Director (Shockwave) movie",
+    "category": "data",
+    "mimeTypes": [
+      "application/x-director"
+    ],
+    "aliases": [],
+    "summary": ".DCR files are data files often associated with Adobe Director, used for multimedia content. They can be opened using specific software on various platforms.",
+    "otherMeanings": [
+      "Kodak Digital Camera RAW Image",
+      "Delphi Component Resource File",
+      "Liberty Video Recording File",
+      "Digital Court Recorder Video File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dcr"
+  },
+  {
+    "ext": "ddf",
+    "name": "OMA DM Device Description Framework file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.syncml.dmddf+xml"
+    ],
+    "aliases": [],
+    "summary": ".DDF is an ambiguous extension most commonly seen as an XML “Device Description Framework” file used with SyncML/OMA device management and Windows MDM, but it is also used by other tools (notably IBM Sterling B2B Integrator and IAR Embedded Workbench). Opening it depends on which product created it.",
+    "otherMeanings": [
+      "Diamond Directive File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ddf"
+  },
+  {
+    "ext": "deb",
+    "name": "Debian package (DEB)",
+    "category": "system",
+    "mimeTypes": [
+      "application/vnd.debian.binary-package"
+    ],
+    "aliases": [],
+    "summary": ".deb is a Debian binary package archive used to install software on Debian-based Linux distributions. It is best opened, inspected, or installed using Debian package tools such as dpkg/dpkg-deb.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/deb"
+  },
+  {
+    "ext": "dif",
+    "name": "Raw DV video stream (DIF)",
+    "category": "video",
+    "mimeTypes": [
+      "video/dv"
+    ],
+    "aliases": [],
+    "summary": ".DIF is most commonly a raw DV (DV-DIF) video stream file. You can open it with DV-capable video tools (often via FFmpeg-based players/editors) or convert it to a more widely supported container like MOV or AVI.",
+    "otherMeanings": [
+      "Data Interchange Format",
+      "MAME CHD Diff File",
+      "Torque Game Engine Model File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dif"
+  },
+  {
+    "ext": "dii",
+    "name": "Summation DII load file",
+    "category": "data",
+    "mimeTypes": [
+      "application/DII"
+    ],
+    "aliases": [],
+    "summary": ".DII is most commonly a Summation image/batch load file used in litigation support to import document records and link them to image files. It is typically opened or imported by eDiscovery/litigation support tools rather than viewed like a normal document.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dii"
+  },
+  {
+    "ext": "dis",
+    "name": "Oracle Discoverer Desktop workbook",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.Mobius.DIS"
+    ],
+    "aliases": [],
+    "summary": ".DIS files are most commonly Oracle Discoverer Desktop workbooks. They are typically opened with Oracle Discoverer Desktop and may also be identified by the IANA-registered MIME type application/vnd.Mobius.DIS.",
+    "otherMeanings": [
+      "JC64dis Project File",
+      "DisSharp Project File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dis"
+  },
+  {
+    "ext": "dit",
+    "name": "DIT data",
+    "category": "data",
+    "mimeTypes": [
+      "application/DIT"
+    ],
+    "aliases": [],
+    "summary": ".DIT is an ambiguous extension most commonly associated with Microsoft Active Directory’s database file (Ntds.dit) and, in a different context, IBM Planning Analytics dimension interface files (.dit). Opening it depends on which application produced it, and many .DIT files are not meant to be opened directly by end users.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dit"
+  },
+  {
+    "ext": "dl",
+    "name": "Datalog source file",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.datalog"
+    ],
+    "aliases": [],
+    "summary": ".dl files are most commonly Datalog source files (text programs/rules) associated with the registered media type application/vnd.datalog. You typically open them with a text editor or a Datalog tool such as Soufflé.",
+    "otherMeanings": [
+      "Zoo Tycoon 2 Data File",
+      "Dynamic Library"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dl"
+  },
+  {
+    "ext": "dll",
+    "name": "Windows DLL (shared library)",
+    "category": "system",
+    "mimeTypes": [
+      "application/x-msdos-program"
+    ],
+    "aliases": [],
+    "summary": ".DLL files are Dynamic Link Libraries: compiled Portable Executable (PE) binaries used mainly on Microsoft Windows to provide shared code and resources to programs. They are not meant to be “opened” like documents; they are loaded by applications or the operating system.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dll"
+  },
+  {
+    "ext": "dmp",
+    "name": "Crash dump (DMP)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.tcpdump.pcap"
+    ],
+    "aliases": [],
+    "summary": ".DMP files are most commonly crash dump (core dump) files that capture a snapshot of memory for debugging after a crash. On Windows, they’re typically opened and analyzed with WinDbg or Visual Studio.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dmp"
+  },
+  {
+    "ext": "dms",
+    "name": "Amiga Disk Masher System (DMS) disk image",
+    "category": "documents",
+    "mimeTypes": [
+      "text/vnd.DMClientScript"
+    ],
+    "aliases": [],
+    "summary": ".DMS is most commonly an Amiga Disk Masher System (DMS) compressed disk image. You typically open it by decompressing it (e.g., with xdms) and then using an Amiga emulator to use the resulting disk image.",
+    "otherMeanings": [
+      "Domino MIDI Sequence",
+      "Dream Maker Script",
+      "Renamed Downloaded File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dms"
+  },
+  {
+    "ext": "doc",
+    "name": "Microsoft Word document (DOC)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/msword"
+    ],
+    "aliases": [],
+    "summary": ".DOC files are widely used document files, primarily associated with Microsoft Word, and can be opened on various platforms using compatible software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/doc"
+  },
+  {
+    "ext": "docm",
+    "name": "Microsoft Word macro-enabled document",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.ms-word.document.macroEnabled.12"
+    ],
+    "aliases": [],
+    "summary": ".DOCM is a Microsoft Word macro-enabled document format (similar to .DOCX) that can contain VBA macros. Open it with a Word-compatible office suite, and treat macros as potentially unsafe unless you trust the source.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/docm"
+  },
+  {
+    "ext": "docx",
+    "name": "Microsoft Word Open XML Document",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    "aliases": [
+      "word"
+    ],
+    "summary": "DOCX files are widely used word-processing documents created by Microsoft Word, supporting rich text and multimedia elements.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/docx"
+  },
+  {
+    "ext": "dot",
+    "name": "Graphviz DOT file",
+    "category": "documents",
+    "mimeTypes": [
+      "text/vnd.graphviz"
+    ],
+    "aliases": [],
+    "summary": ".DOT files most commonly contain Graphviz “DOT language” text that describes graphs (nodes and edges) for rendering diagrams. You can open them in Graphviz tools or any text editor, and render them to images/PDF using the Graphviz command-line programs.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dot"
+  },
+  {
+    "ext": "dpg",
+    "name": "DPGraph document",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.dpgraph"
+    ],
+    "aliases": [],
+    "summary": ".DPG files are data files used by specific applications and can be opened with compatible software across various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dpg"
+  },
+  {
+    "ext": "dpx",
+    "name": "Digital Picture Exchange (DPX)",
+    "category": "images",
+    "mimeTypes": [
+      "image/dpx"
+    ],
+    "aliases": [],
+    "summary": ".DPX files are widely used in professional film and video production for storing high-quality image sequences.",
+    "otherMeanings": [
+      "DrawPlus Template",
+      "VASCO DIGIPASS File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dpx"
+  },
+  {
+    "ext": "drle",
+    "name": "DICOM RLE image data",
+    "category": "images",
+    "mimeTypes": [
+      "image/dicom-rle"
+    ],
+    "aliases": [],
+    "summary": ".DRLE is most commonly associated with DICOM run-length encoded (RLE) image data used in medical imaging workflows. It is not a general-purpose photo format, so it typically opens with DICOM-capable tools rather than standard image viewers.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/drle"
+  },
+  {
+    "ext": "dsm",
+    "name": "DeSmuME movie (DSM)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.desmume.movie"
+    ],
+    "aliases": [],
+    "summary": ".DSM is most commonly a DeSmuME “movie” (input recording) file used for Nintendo DS emulation replays and tool-assisted speedruns. You typically open it in the DeSmuME emulator rather than in a media player.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dsm"
+  },
+  {
+    "ext": "dtd",
+    "name": "XML document type definition (.DTD)",
+    "category": "config",
+    "mimeTypes": [
+      "application/xml-dtd"
+    ],
+    "aliases": [],
+    "summary": ".dtd files are Document Type Definition files used with XML (and related SGML-family) documents to define the allowed structure, elements, and entities. You typically open them in a text editor or an XML-aware editor/IDE.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dtd"
+  },
+  {
+    "ext": "dts",
+    "name": "DTS Coherent Acoustics audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/vnd.dts"
+    ],
+    "aliases": [],
+    "summary": ".DTS files are digital audio files used for high-quality sound playback, commonly associated with surround sound systems.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dts"
+  },
+  {
+    "ext": "dv",
+    "name": "Digital Video (DV) stream",
+    "category": "video",
+    "mimeTypes": [
+      "video/dv"
+    ],
+    "aliases": [],
+    "summary": ".DV files are digital video files commonly used in video editing and production, compatible with various multimedia software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dv"
+  },
+  {
+    "ext": "dwg",
+    "name": "AutoCAD Drawing File",
+    "category": "cad",
+    "mimeTypes": [
+      "image/vnd.dwg"
+    ],
+    "aliases": [],
+    "summary": ".DWG is a CAD drawing format best known as AutoCAD’s native drawing file, used for 2D/3D design and technical documentation. Open it with Autodesk AutoCAD or a DWG viewer such as Autodesk DWG TrueView.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/dwg"
+  },
+  {
+    "ext": "eml",
+    "name": "Email message (EML)",
+    "category": "documents",
+    "mimeTypes": [
+      "message/rfc822"
+    ],
+    "aliases": [],
+    "summary": ".EML is a saved single email message file, typically containing headers, body text, and optional MIME attachments. It is commonly opened with email clients such as Microsoft Outlook or other mail viewers.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/eml"
+  },
+  {
+    "ext": "eol",
+    "name": "Digital Winds music file",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/vnd.digital-winds"
+    ],
+    "aliases": [],
+    "summary": ".EOL is most commonly associated with the Digital Winds music format and is mapped to the IANA-registered media type audio/vnd.digital-winds. In practice, these files may not open in modern mainstream players, so you may need specialty software or format identification tools.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/eol"
+  },
+  {
+    "ext": "ep",
+    "name": "Bluetooth Easy Pairing OOB data",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.bluetooth.ep.oob"
+    ],
+    "aliases": [],
+    "summary": ".EP files are most commonly Bluetooth “Easy Pairing” (EP) out-of-band (OOB) data used with NFC-based Bluetooth pairing. They are typically consumed by Bluetooth/NFC tools and device stacks rather than opened like a document.",
+    "otherMeanings": [
+      "Pencil Document",
+      "Explore Project"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ep"
+  },
+  {
+    "ext": "eps",
+    "name": "Encapsulated PostScript (EPS)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".EPS files are Encapsulated PostScript files used for storing vector graphics and images, widely supported across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/eps"
+  },
+  {
+    "ext": "eps2",
+    "name": "Encapsulated PostScript Level 2 (EPS2)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".EPS2 is most commonly an Encapsulated PostScript file (often described as Adobe Level 2 EPS). You can open or convert it with PostScript/EPS-capable tools such as Ghostscript-based viewers and converters.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/eps2"
+  },
+  {
+    "ext": "eps3",
+    "name": "Encapsulated PostScript Level 3 (EPS3)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".EPS3 is typically an Encapsulated PostScript (EPS) Level 3 file, a PostScript-based format used to exchange graphics and print-ready artwork. You can open or convert it with EPS/PostScript tools such as Ghostscript and apps that import EPS.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/eps3"
+  },
+  {
+    "ext": "epsf",
+    "name": "Encapsulated PostScript (EPSF)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".EPSF files are Encapsulated PostScript (EPS) files—PostScript programs packaged for embedding and printing, commonly used for vector graphics and page-layout workflows. They are typically opened or rendered with PostScript/EPS-capable tools such as Ghostscript-based viewers.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/epsf"
+  },
+  {
+    "ext": "epsi",
+    "name": "Encapsulated PostScript with preview (EPSI)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/postscript"
+    ],
+    "aliases": [],
+    "summary": ".epsi is an EPS (Encapsulated PostScript) file that includes an added, device-independent bitmap preview (usually low-resolution black-and-white) stored as PostScript comments.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/epsi"
+  },
+  {
+    "ext": "epub",
+    "name": "EPUB ebook",
+    "category": "ebooks",
+    "mimeTypes": [
+      "application/epub+zip"
+    ],
+    "aliases": [],
+    "summary": ".EPUB files are widely used for digital books and can be opened with various e-reader apps across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/epub"
+  },
+  {
+    "ext": "erf",
+    "name": "Epson Raw image (ERF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-epson-erf"
+    ],
+    "aliases": [],
+    "summary": ".ERF files are raw image files used by Epson digital cameras, primarily opened with specialized photo editing software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/erf"
+  },
+  {
+    "ext": "evb",
+    "name": "EVRC-B speech audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/EVRCB"
+    ],
+    "aliases": [],
+    "summary": ".EVB is an EVRC-B speech audio file format associated with the IANA-registered media type audio/EVRCB. It most often contains narrowband voice (typically 8 kHz, mono) rather than music-quality audio.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/evb"
+  },
+  {
+    "ext": "exr",
+    "name": "OpenEXR image",
+    "category": "images",
+    "mimeTypes": [
+      "image/aces"
+    ],
+    "aliases": [],
+    "summary": ".EXR is an OpenEXR high-dynamic-range (HDR) image format widely used in film/VFX pipelines and supports features like multiple channels/layers and (optionally) deep image data.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/exr"
+  },
+  {
+    "ext": "fit",
+    "name": "FITS astronomy image (FIT)",
+    "category": "images",
+    "mimeTypes": [
+      "image/fits"
+    ],
+    "aliases": [],
+    "summary": ".FIT is most commonly a FITS (Flexible Image Transport System) file used in astronomy to store images and related scientific data. Open it with FITS-capable tools rather than renaming the extension.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fit"
+  },
+  {
+    "ext": "fits",
+    "name": "Flexible Image Transport System (FITS)",
+    "category": "images",
+    "mimeTypes": [
+      "image/fits"
+    ],
+    "aliases": [],
+    "summary": ".FITS is an astronomy-focused file format used to store images and other scientific data (like tables) together with rich metadata in text headers. You can open it with common astronomy tools (e.g., DS9) or read it in Python with Astropy.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fits"
+  },
+  {
+    "ext": "flac",
+    "name": "Free Lossless Audio Codec (FLAC)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/flac"
+    ],
+    "aliases": [],
+    "summary": ".FLAC files are high-quality audio files used for lossless compression, making them ideal for music enthusiasts who prioritize sound quality.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/flac"
+  },
+  {
+    "ext": "fli",
+    "name": "Autodesk FLIC animation (FLI)",
+    "category": "video",
+    "mimeTypes": [
+      "video/fli"
+    ],
+    "aliases": [],
+    "summary": ".FLI files are a type of video file format primarily used for animation sequences and can be opened with specific multimedia software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fli"
+  },
+  {
+    "ext": "flv",
+    "name": "Flash Video (FLV)",
+    "category": "video",
+    "mimeTypes": [
+      "video/x-flv"
+    ],
+    "aliases": [],
+    "summary": "FLV files are video files primarily used for streaming and can be opened with various media players across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/flv"
+  },
+  {
+    "ext": "fo",
+    "name": "XSL Formatting Objects (XSL-FO)",
+    "category": "data",
+    "mimeTypes": [
+      "application/vnd.software602.filler.form+xml"
+    ],
+    "aliases": [],
+    "summary": ".FO most commonly refers to an XSL-FO (XSL Formatting Objects) XML document used to render paginated output like PDF via an FO processor. The same .fo extension is also used for Software602 602XML electronic forms, so you may need to identify which kind you have before choosing an app.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fo"
+  },
+  {
+    "ext": "fpx",
+    "name": "FlashPix image",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.fpx"
+    ],
+    "aliases": [],
+    "summary": ".FPX is a FlashPix bitmap image format designed for multi-resolution, tiled images. It may not open in many modern default photo viewers, so you often need a dedicated viewer or a conversion workflow on a desktop.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fpx"
+  },
+  {
+    "ext": "fts",
+    "name": "FITS astronomy image (FTS)",
+    "category": "images",
+    "mimeTypes": [
+      "image/fits"
+    ],
+    "aliases": [],
+    "summary": ".FTS is most commonly a FITS (Flexible Image Transport System) file used to store astronomical images and related scientific data. You can open it with FITS-capable viewers such as SAOImage DS9 or other FITS tools.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fts"
+  },
+  {
+    "ext": "fvt",
+    "name": "FAST Search & Transfer video (FVT)",
+    "category": "video",
+    "mimeTypes": [
+      "video/vnd.fvt"
+    ],
+    "aliases": [],
+    "summary": ".FVT is a video file format associated with FAST Search & Transfer (FAST) video content. It is uncommon today, so opening it often requires legacy or specialized playback tools rather than default media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/fvt"
+  },
+  {
+    "ext": "gcd",
+    "name": "General Content Descriptor (GCD)",
+    "category": "documents",
+    "mimeTypes": [
+      "text/x-pcs-gcd"
+    ],
+    "aliases": [],
+    "summary": ".GCD most commonly refers to a plain-text General Content Descriptor used by older mobile-content download workflows (e.g., ringtones/pictures). It’s typically opened as text, and on servers it’s often served with the MIME type text/x-pcs-gcd.",
+    "otherMeanings": [
+      "Generic CADD Drawing File",
+      "Fallout 2 Character Profile File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gcd"
+  },
+  {
+    "ext": "genozip",
+    "name": "Genozip compressed genomic file",
+    "category": "archives",
+    "mimeTypes": [
+      "application/vnd.genozip"
+    ],
+    "aliases": [],
+    "summary": ".genozip is a compressed archive format created by the Genozip tool, commonly used in bioinformatics to compress genomic data files. You typically open it by decompressing with Genozip’s command-line utilities.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/genozip"
+  },
+  {
+    "ext": "gf",
+    "name": "TeX generic font bitmap (GF)",
+    "category": "fonts",
+    "mimeTypes": [
+      "application/x-tex-gf"
+    ],
+    "aliases": [],
+    "summary": ".gf files are TeX/METAFONT “generic font” bitmap output files, typically converted to .pk for use by DVI/TeX tools. You usually open them with TeX utilities like gftype or convert them with gftopk.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gf"
+  },
+  {
+    "ext": "gff3",
+    "name": "Generic Feature Format version 3 (GFF3)",
+    "category": "documents",
+    "mimeTypes": [
+      "text/gff3"
+    ],
+    "aliases": [],
+    "summary": ".gff3 is a text-based genome annotation file used to describe genomic features (genes, exons, CDS, etc.) in a standardized 9-column format. You can open it with genome browsers like IGV or with a plain-text editor for inspection.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gff3"
+  },
+  {
+    "ext": "gif",
+    "name": "Graphics Interchange Format",
+    "category": "images",
+    "mimeTypes": [
+      "image/gif"
+    ],
+    "aliases": [],
+    "summary": "GIF is a widely used image format known for its ability to support animations and limited color palettes.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gif"
+  },
+  {
+    "ext": "gv",
+    "name": "Graphviz DOT file (GV)",
+    "category": "documents",
+    "mimeTypes": [
+      "text/vnd.graphviz"
+    ],
+    "aliases": [],
+    "summary": ".GV files are Graphviz DOT graph source files (plain text) used to describe diagrams and network graphs. They are typically opened and rendered with Graphviz tools, and the associated MIME type is text/vnd.graphviz.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gv"
+  },
+  {
+    "ext": "gz",
+    "name": "Gzip Compressed File",
+    "category": "archives",
+    "mimeTypes": [
+      "application/gzip"
+    ],
+    "aliases": [],
+    "summary": "GZ files are compressed using the gzip algorithm, commonly used for reducing file size and bundling files with TAR.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/gz"
+  },
+  {
+    "ext": "hdr",
+    "name": "Radiance HDR image",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.radiance"
+    ],
+    "aliases": [],
+    "summary": ".HDR files are high dynamic range image files used for storing photographic images with a high range of luminance.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/hdr"
+  },
+  {
+    "ext": "heic",
+    "name": "High Efficiency Image Container",
+    "category": "images",
+    "mimeTypes": [
+      "image/heic",
+      "image/heif"
+    ],
+    "aliases": [],
+    "summary": "HEIC files offer high-quality images with reduced file sizes, commonly used by modern smartphones like iPhones.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/heic"
+  },
+  {
+    "ext": "heif",
+    "name": "High Efficiency Image Format (HEIF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/heif"
+    ],
+    "aliases": [],
+    "summary": ".HEIF files are advanced image files known for efficient compression and high image quality, widely supported on modern devices.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/heif"
+  },
+  {
+    "ext": "hej2",
+    "name": "HEIF-wrapped JPEG 2000 image (HEJ2)",
+    "category": "images",
+    "mimeTypes": [
+      "image/hej2k"
+    ],
+    "aliases": [],
+    "summary": ".HEJ2 is an image format that stores a JPEG 2000 image inside an HEIF container. It’s supported by GIMP (import/export) and may not open in many default photo viewers.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/hej2"
+  },
+  {
+    "ext": "hh",
+    "name": "HH source file",
+    "category": "code",
+    "mimeTypes": [
+      "text/x-c++hdr"
+    ],
+    "aliases": [],
+    "summary": ".hh is most commonly a C++ header source file used to declare interfaces (functions, classes, constants) for C++ programs. You open it with a text editor or an IDE, not a document viewer.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/hh"
+  },
+  {
+    "ext": "html",
+    "name": "HyperText Markup Language (HTML)",
+    "category": "web",
+    "mimeTypes": [
+      "text/html"
+    ],
+    "aliases": [],
+    "summary": ".HTML files are web documents used to structure content on the internet and can be opened in any web browser.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/html"
+  },
+  {
+    "ext": "ico",
+    "name": "Windows icon (ICO)",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.microsoft.icon"
+    ],
+    "aliases": [],
+    "summary": ".ICO files are image files used primarily for icons in Microsoft Windows. They can be opened with various applications on different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ico"
+  },
+  {
+    "ext": "jls",
+    "name": "JPEG-LS image",
+    "category": "images",
+    "mimeTypes": [
+      "image/jls"
+    ],
+    "aliases": [],
+    "summary": ".JLS files are image files used primarily for storing compressed image data using the JPEG-LS format, known for its lossless compression capabilities.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/jls"
+  },
+  {
+    "ext": "jp2",
+    "name": "JPEG 2000 image (JP2)",
+    "category": "images",
+    "mimeTypes": [
+      "image/jp2"
+    ],
+    "aliases": [],
+    "summary": ".JP2 files are high-quality image files using JPEG 2000 compression, commonly used in professional imaging applications.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/jp2"
+  },
+  {
+    "ext": "jpeg",
+    "name": "JPEG image (Joint Photographic Experts Group)",
+    "category": "images",
+    "mimeTypes": [
+      "image/jpeg"
+    ],
+    "aliases": [],
+    "summary": ".JPEG files are widely used image files that can be opened with various applications across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/jpeg"
+  },
+  {
+    "ext": "jpg",
+    "name": "JPEG image (Joint Photographic Experts Group)",
+    "category": "images",
+    "mimeTypes": [
+      "image/jpeg"
+    ],
+    "aliases": [
+      "jpeg",
+      "jpe"
+    ],
+    "summary": "JPEG is a widely used image format known for its lossy compression, making it ideal for digital photography and web graphics.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/jpg"
+  },
+  {
+    "ext": "m1v",
+    "name": "MPEG-1 video (M1V)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".M1V files are video files encoded in the MPEG-1 format, commonly used for video playback on various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/m1v"
+  },
+  {
+    "ext": "m2v",
+    "name": "MPEG-2 video (M2V)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".M2V files are MPEG-2 video files commonly used in video editing and broadcasting. They can be opened with various media players and editing software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/m2v"
+  },
+  {
+    "ext": "m4a",
+    "name": "MPEG-4 audio (M4A)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/mp4"
+    ],
+    "aliases": [],
+    "summary": ".M4A files are audio files commonly used for storing music and podcasts, playable on most devices and platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/m4a"
+  },
+  {
+    "ext": "m4v",
+    "name": "MPEG-4 video (M4V)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mp4"
+    ],
+    "aliases": [],
+    "summary": ".M4V files are video files used primarily for storing movies and TV shows. They are similar to MP4 files and can be opened with various media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/m4v"
+  },
+  {
+    "ext": "mj2",
+    "name": "Motion JPEG 2000 video (MJ2)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mj2"
+    ],
+    "aliases": [],
+    "summary": "MJ2 files are video files using the Motion JPEG 2000 format, primarily for professional and archival purposes.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mj2"
+  },
+  {
+    "ext": "mkv",
+    "name": "Matroska Video (MKV)",
+    "category": "video",
+    "mimeTypes": [
+      "video/x-matroska"
+    ],
+    "aliases": [],
+    "summary": "MKV is a versatile multimedia container format known for supporting high-quality video and multiple audio and subtitle tracks.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mkv"
+  },
+  {
+    "ext": "mlp",
+    "name": "Meridian Lossless Packing (MLP) audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/vnd.dolby.mlp"
+    ],
+    "aliases": [],
+    "summary": ".MLP files are audio files used primarily for lossless audio compression, compatible with select media players and editing software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mlp"
+  },
+  {
+    "ext": "mov",
+    "name": "Apple QuickTime movie (MOV)",
+    "category": "video",
+    "mimeTypes": [
+      "video/quicktime"
+    ],
+    "aliases": [],
+    "summary": ".MOV files are multimedia containers primarily used for video playback and editing, compatible with most major platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mov"
+  },
+  {
+    "ext": "mp1",
+    "name": "MPEG-1 Audio Layer I (MP1)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/mpeg"
+    ],
+    "aliases": [],
+    "summary": "MP1 files are audio files commonly used in early digital audio applications, playable on multiple platforms with compatible software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mp1"
+  },
+  {
+    "ext": "mp2",
+    "name": "MPEG-1 Audio Layer II (MP2)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".MP2 files are audio files commonly used in broadcasting and can be opened with various media players across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mp2"
+  },
+  {
+    "ext": "mp3",
+    "name": "MPEG Audio Layer III",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/mpeg"
+    ],
+    "aliases": [],
+    "summary": "MP3 is a popular audio format known for its efficient compression, making it ideal for music and podcasts.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mp3"
+  },
+  {
+    "ext": "mp4",
+    "name": "MPEG-4 Part 14 Video",
+    "category": "video",
+    "mimeTypes": [
+      "video/mp4"
+    ],
+    "aliases": [],
+    "summary": "MP4 is a popular multimedia container format used for storing video, audio, subtitles, and metadata, ideal for streaming and sharing across devices.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mp4"
+  },
+  {
+    "ext": "mpa",
+    "name": "MPEG audio stream (MPA)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".MPA files are audio files, often associated with MPEG audio streams, and can be played using various media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mpa"
+  },
+  {
+    "ext": "mpe",
+    "name": "MPEG video (MPE)",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".MPE files are video files associated with the MPEG format, commonly used for video playback on various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mpe"
+  },
+  {
+    "ext": "mpeg",
+    "name": "MPEG video",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".MPEG files are widely used video files known for their compatibility and efficiency in storing video and audio data.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mpeg"
+  },
+  {
+    "ext": "mpg",
+    "name": "MPEG video",
+    "category": "video",
+    "mimeTypes": [
+      "video/mpeg"
+    ],
+    "aliases": [],
+    "summary": ".MPG files are widely used video files compatible with various media players across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/mpg"
+  },
+  {
+    "ext": "nc",
+    "name": "NetCDF scientific dataset",
+    "category": "gis",
+    "mimeTypes": [
+      "application/x-netcdf"
+    ],
+    "aliases": [],
+    "summary": ".NC files are data files commonly used for scientific data storage and can be opened with specialized software on various platforms.",
+    "otherMeanings": [
+      "Mastercam Numerical Control File",
+      "mcrypt Encrypted File",
+      "DSTV Numerical Control File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/nc"
+  },
+  {
+    "ext": "nef",
+    "name": "Nikon Electronic Format raw image (NEF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-nikon-nef"
+    ],
+    "aliases": [],
+    "summary": ".NEF files are raw image files captured by Nikon cameras, requiring specialized software to open and edit.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/nef"
+  },
+  {
+    "ext": "odp",
+    "name": "OpenDocument Presentation (ODP)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.oasis.opendocument.presentation"
+    ],
+    "aliases": [],
+    "summary": ".ODP files are presentation documents used primarily with OpenDocument software like LibreOffice Impress and Apache OpenOffice, providing a free alternative to proprietary formats.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/odp"
+  },
+  {
+    "ext": "ods",
+    "name": "OpenDocument Spreadsheet (ODS)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.oasis.opendocument.spreadsheet"
+    ],
+    "aliases": [],
+    "summary": ".ODS files are spreadsheet documents used primarily by OpenOffice and LibreOffice, compatible with various platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ods"
+  },
+  {
+    "ext": "odt",
+    "name": "OpenDocument Text (ODT)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.oasis.opendocument.text"
+    ],
+    "aliases": [],
+    "summary": ".ODT files are widely used for creating text documents and can be opened with various software across different platforms.",
+    "otherMeanings": [
+      "Origin Dialog Theme",
+      "OOMMF Data Table"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/odt"
+  },
+  {
+    "ext": "ogg",
+    "name": "Ogg Vorbis audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ogg"
+    ],
+    "aliases": [],
+    "summary": ".OGG files are audio files that offer high-quality sound and are supported by many media players across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ogg"
+  },
+  {
+    "ext": "ogv",
+    "name": "Ogg video (Theora)",
+    "category": "video",
+    "mimeTypes": [
+      "video/ogg"
+    ],
+    "aliases": [],
+    "summary": ".OGV files are video files commonly used for streaming and storing video content and can be opened with various media players across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ogv"
+  },
+  {
+    "ext": "opus",
+    "name": "Opus audio",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/ogg"
+    ],
+    "aliases": [],
+    "summary": ".OPUS files are audio files widely used for efficient streaming and storage, playable on various platforms with compatible software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/opus"
+  },
+  {
+    "ext": "orf",
+    "name": "Olympus Raw image (ORF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-olympus-orf"
+    ],
+    "aliases": [],
+    "summary": ".ORF files are raw image files created by Olympus digital cameras, used for high-quality photo editing.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/orf"
+  },
+  {
+    "ext": "pbm",
+    "name": "Portable Bitmap (PBM)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-portable-bitmap"
+    ],
+    "aliases": [],
+    "summary": ".PBM files are simple monochrome image files used in various applications and are supported by multiple platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/pbm"
+  },
+  {
+    "ext": "pcx",
+    "name": "PC Paintbrush image (PCX)",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.zbrush.pcx"
+    ],
+    "aliases": [],
+    "summary": ".PCX files are a legacy image format that can be opened with specific software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/pcx"
+  },
+  {
+    "ext": "pdf",
+    "name": "Portable Document Format",
+    "category": "documents",
+    "mimeTypes": [
+      "application/pdf"
+    ],
+    "aliases": [
+      "xpdf"
+    ],
+    "summary": "PDF files maintain consistent formatting across devices and are widely used for documents that require a fixed layout, such as forms and reports.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/pdf"
+  },
+  {
+    "ext": "pgm",
+    "name": "Portable Graymap (PGM)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-portable-graymap"
+    ],
+    "aliases": [],
+    "summary": ".PGM files are grayscale image files used in various applications and can be opened with compatible software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/pgm"
+  },
+  {
+    "ext": "png",
+    "name": "Portable Network Graphics",
+    "category": "images",
+    "mimeTypes": [
+      "image/png"
+    ],
+    "aliases": [],
+    "summary": "PNG is a widely-used lossless image format known for its support of transparency and high-quality text rendering.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/png"
+  },
+  {
+    "ext": "ppm",
+    "name": "Portable Pixmap (PPM)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-portable-pixmap"
+    ],
+    "aliases": [],
+    "summary": ".PPM files are image files used in specific applications, compatible with multiple platforms.",
+    "otherMeanings": [
+      "Flipnote Studio Animation",
+      "Post Programmable Memory File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ppm"
+  },
+  {
+    "ext": "ppt",
+    "name": "Microsoft PowerPoint presentation (PPT)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.ms-powerpoint"
+    ],
+    "aliases": [],
+    "summary": ".PPT files are presentation documents created by Microsoft PowerPoint, widely used for creating slideshows.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ppt"
+  },
+  {
+    "ext": "pptx",
+    "name": "Microsoft PowerPoint Open XML Presentation",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    ],
+    "aliases": [],
+    "summary": "PPTX files are widely used for creating and sharing presentation decks with multimedia content.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/pptx"
+  },
+  {
+    "ext": "psd",
+    "name": "Adobe Photoshop document (PSD)",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.adobe.photoshop"
+    ],
+    "aliases": [],
+    "summary": ".PSD files are layered image files created with Adobe Photoshop, widely used for graphic design and photo editing.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/psd"
+  },
+  {
+    "ext": "qcp",
+    "name": "Qualcomm PureVoice audio (QCP)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/EVRC-QCP"
+    ],
+    "aliases": [],
+    "summary": ".QCP files are audio files primarily used for voice recordings and are supported by specific applications across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/qcp"
+  },
+  {
+    "ext": "qt",
+    "name": "Apple QuickTime movie (QT)",
+    "category": "video",
+    "mimeTypes": [
+      "video/quicktime"
+    ],
+    "aliases": [],
+    "summary": ".QT files are video files associated with Apple's QuickTime framework, commonly used for storing video and audio content.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/qt"
+  },
+  {
+    "ext": "ra",
+    "name": "RealAudio (RA)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-pn-realaudio"
+    ],
+    "aliases": [],
+    "summary": ".RA files are RealAudio audio files used for streaming audio over the internet and can be opened with specific media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ra"
+  },
+  {
+    "ext": "ram",
+    "name": "RealAudio metadata playlist (RAM)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-pn-realaudio"
+    ],
+    "aliases": [],
+    "summary": ".RAM files are audio files associated with RealAudio, primarily used for streaming audio over the internet.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ram"
+  },
+  {
+    "ext": "rm",
+    "name": "RealMedia (RM)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-pn-realaudio"
+    ],
+    "aliases": [],
+    "summary": ".RM files are audio files associated with RealMedia, often used for streaming audio content over the internet.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/rm"
+  },
+  {
+    "ext": "rtf",
+    "name": "Rich Text Format (RTF)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/rtf"
+    ],
+    "aliases": [],
+    "summary": ".RTF files are versatile document files that can be opened with various word processors across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/rtf"
+  },
+  {
+    "ext": "sgi",
+    "name": "Silicon Graphics image (SGI)",
+    "category": "images",
+    "mimeTypes": [
+      "image/vnd.sealedmedia.softseal.gif"
+    ],
+    "aliases": [],
+    "summary": ".SGI files are image files used primarily in graphics applications and can be opened with compatible software across different platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/sgi"
+  },
+  {
+    "ext": "smk",
+    "name": "Smacker video (SMK)",
+    "category": "video",
+    "mimeTypes": [
+      "video/vnd.radgamettools.smacker"
+    ],
+    "aliases": [],
+    "summary": "SMK Video Files are used by specific applications for video playback, often in gaming or multimedia environments.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/smk"
+  },
+  {
+    "ext": "snd",
+    "name": "Sun/NeXT sound file (SND)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/basic"
+    ],
+    "aliases": [],
+    "summary": ".SND files are audio files used by various applications, and they can be opened with compatible software across different platforms.",
+    "otherMeanings": [
+      "Akai MPC Sample"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/snd"
+  },
+  {
+    "ext": "svg",
+    "name": "SVG vector image",
+    "category": "images",
+    "mimeTypes": [
+      "image/svg+xml"
+    ],
+    "aliases": [],
+    "summary": "SVG files are XML-based vector graphics that maintain quality at any size, commonly used for web graphics.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/svg"
+  },
+  {
+    "ext": "tar",
+    "name": "Tape Archive (TAR)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/x-tar"
+    ],
+    "aliases": [],
+    "summary": "TAR files are used to bundle multiple files into a single archive without compression, primarily in Unix/Linux environments.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/tar"
+  },
+  {
+    "ext": "tiff",
+    "name": "Tag Image File Format (TIFF)",
+    "category": "images",
+    "mimeTypes": [
+      "image/tiff"
+    ],
+    "aliases": [],
+    "summary": "TIFF files are high-quality image files used widely in professional settings, compatible with most major platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/tiff"
+  },
+  {
+    "ext": "ts",
+    "name": "TypeScript source file",
+    "category": "code",
+    "mimeTypes": [
+      "text/vnd.trolltech.linguist"
+    ],
+    "aliases": [],
+    "summary": ".TS files are primarily associated with TypeScript files used in web development and can be opened with code editors on various platforms.",
+    "otherMeanings": [
+      "Video Transport Stream File",
+      "Qt Translation Source File"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/ts"
+  },
+  {
+    "ext": "txt",
+    "name": "Plain text file (TXT)",
+    "category": "documents",
+    "mimeTypes": [
+      "text/plain"
+    ],
+    "aliases": [
+      "text"
+    ],
+    "summary": "TXT files contain plain text and can be opened on any operating system with a variety of text editors.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/txt"
+  },
+  {
+    "ext": "wav",
+    "name": "Waveform Audio File Format (WAV)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/wav",
+      "audio/x-wav"
+    ],
+    "aliases": [],
+    "summary": "WAV files are high-quality audio files often used in professional audio recording and editing due to their lossless nature.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/wav"
+  },
+  {
+    "ext": "webm",
+    "name": "WebM video",
+    "category": "video",
+    "mimeTypes": [
+      "video/webm"
+    ],
+    "aliases": [],
+    "summary": ".WEBM files are video files designed for web streaming, offering high-quality video with efficient compression, widely supported across platforms.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/webm"
+  },
+  {
+    "ext": "webp",
+    "name": "WebP image",
+    "category": "images",
+    "mimeTypes": [
+      "image/webp"
+    ],
+    "aliases": [],
+    "summary": ".WEBP files are image files known for their efficient compression, balancing quality and file size, and are supported by many modern browsers and applications.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/webp"
+  },
+  {
+    "ext": "wm",
+    "name": "Windows Media video (WM)",
+    "category": "video",
+    "mimeTypes": [
+      "video/x-ms-wm"
+    ],
+    "aliases": [],
+    "summary": ".WM files are video files used in specific applications, compatible with various platforms using suitable software.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/wm"
+  },
+  {
+    "ext": "wma",
+    "name": "Windows Media Audio (WMA)",
+    "category": "audio",
+    "mimeTypes": [
+      "audio/x-ms-wma"
+    ],
+    "aliases": [],
+    "summary": ".WMA files are audio files developed by Microsoft, commonly used for music and other audio content.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/wma"
+  },
+  {
+    "ext": "wmv",
+    "name": "Windows Media Video (WMV)",
+    "category": "video",
+    "mimeTypes": [
+      "video/x-ms-wmv"
+    ],
+    "aliases": [],
+    "summary": ".WMV files are video files commonly used for streaming and storing video content, compatible with various media players.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/wmv"
+  },
+  {
+    "ext": "xbm",
+    "name": "X BitMap (XBM)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-xbitmap"
+    ],
+    "aliases": [],
+    "summary": ".XBM files are bitmap image files primarily used for storing monochrome images in a plain text format.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/xbm"
+  },
+  {
+    "ext": "xls",
+    "name": "Microsoft Excel workbook (XLS)",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.ms-excel"
+    ],
+    "aliases": [],
+    "summary": ".XLS files are spreadsheet documents created by Microsoft Excel, widely used for data organization and analysis.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/xls"
+  },
+  {
+    "ext": "xlsx",
+    "name": "Microsoft Excel Open XML Spreadsheet",
+    "category": "documents",
+    "mimeTypes": [
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    "aliases": [],
+    "summary": "XLSX files are widely-used spreadsheet files that store data, formulas, and charts, and are compatible with various spreadsheet applications.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/xlsx"
+  },
+  {
+    "ext": "xpm",
+    "name": "X PixMap (XPM)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-xpixmap"
+    ],
+    "aliases": [],
+    "summary": "XPM files are bitmap image files used primarily in Unix-based systems, often for icon and cursor creation.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/xpm"
+  },
+  {
+    "ext": "xwd",
+    "name": "X Window Dump (XWD)",
+    "category": "images",
+    "mimeTypes": [
+      "image/x-xwindowdump"
+    ],
+    "aliases": [],
+    "summary": ".XWD files are image files used primarily for storing screen captures in the X Window System, commonly used on Unix and Linux systems.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/xwd"
+  },
+  {
+    "ext": "zip",
+    "name": "ZIP archive (PKWARE ZIP)",
+    "category": "archives",
+    "mimeTypes": [
+      "application/zip"
+    ],
+    "aliases": [],
+    "summary": "ZIP archives are widely used to compress and bundle multiple files or folders for easier storage and sharing.",
+    "otherMeanings": [
+      "MAME Game ROM"
+    ],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/zip"
+  },
+  {
+    "ext": "zz",
+    "name": "Zzip Compressed Archive",
+    "category": "archives",
+    "mimeTypes": [
+      "application/x-zzip"
+    ],
+    "aliases": [],
+    "summary": "ZZ files are compressed archives using the Zzip algorithm, offering efficient file size reduction for storage and transfer.",
+    "otherMeanings": [],
+    "reviewed": true,
+    "reviewedAt": "2026-03-18",
+    "url": "https://open-the-file.com/file-extension/zz"
+  }
+]

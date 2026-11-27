@@ -1,0 +1,81 @@
+{
+  "name": "open-the-file-extensions",
+  "version": "0.1.0",
+  "generated": "2026-11-27",
+  "license": "CC-BY-4.0",
+  "attribution": "File extension data by Open-The-File.com (https://open-the-file.com), CC BY 4.0",
+  "source": "https://open-the-file.com",
+  "scope": "reviewed",
+  "count": 221,
+  "reviewedCount": 221,
+  "categories": {
+    "data": {
+      "name": "Data",
+      "count": 51
+    },
+    "images": {
+      "name": "Images",
+      "count": 41
+    },
+    "audio": {
+      "name": "Audio",
+      "count": 33
+    },
+    "documents": {
+      "name": "Documents",
+      "count": 33
+    },
+    "video": {
+      "name": "Video",
+      "count": 27
+    },
+    "archives": {
+      "name": "Archives",
+      "count": 12
+    },
+    "3d": {
+      "name": "3D",
+      "count": 4
+    },
+    "code": {
+      "name": "Code",
+      "count": 4
+    },
+    "system": {
+      "name": "System",
+      "count": 3
+    },
+    "cad": {
+      "name": "CAD",
+      "count": 2
+    },
+    "certificates": {
+      "name": "Certificates",
+      "count": 2
+    },
+    "ebooks": {
+      "name": "eBooks",
+      "count": 2
+    },
+    "gis": {
+      "name": "GIS",
+      "count": 2
+    },
+    "web": {
+      "name": "Web",
+      "count": 2
+    },
+    "config": {
+      "name": "Configuration",
+      "count": 1
+    },
+    "fonts": {
+      "name": "Fonts",
+      "count": 1
+    },
+    "subtitles": {
+      "name": "Subtitles",
+      "count": 1
+    }
+  }
+}

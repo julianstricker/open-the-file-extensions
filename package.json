@@ -1,0 +1,24 @@
+{
+  "name": "open-the-file-extensions",
+  "version": "0.1.0",
+  "description": "File extensions with name, category, MIME types and ambiguity notes, from Open-The-File.com",
+  "license": "CC-BY-4.0",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "file-extension",
+    "file-extensions",
+    "file-types",
+    "mime",
+    "mime-types",
+    "dataset"
+  ],
+  "homepage": "https://open-the-file.com"
+}
